@@ -15,8 +15,13 @@ app.set("view engine", "ejs")
 
 //4 Routing code
 
+app.post("/create-item", (req,res) =>{
+    console.log(req.body);
+    res.json({test: "success"});
+})
+
 app.get("/", function(req, res){
-    res.end(`<h1>Hello World by Joseph</h1>`)
+    res.render('harid')
 });
 
 app.get("/about", function(req, res){
@@ -32,3 +37,6 @@ let PORT = 3000;
 server.listen(PORT, function(){
     console.log(`This server is running successfully on port: ${PORT}`);
 })
+
+// get - database dan malumotni olish uchun GET ishlatiladi (malumotni oqish uchun)
+// post - malum bir malumotni ozi bilan olib keladi va malumotni database ga yozadi!
