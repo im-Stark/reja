@@ -1,0 +1,180 @@
+
+{
+  "name": "Joseph",
+  "profession": "Software Engineer",
+  "age": "20",
+  "residence": "Korea",
+  "address": "Seoul, South Korea",
+  "hometown": "Fergana, Uzbekistan",
+  "nationality": "Uzbekistan",
+  "freelance": "Available",
+  "languages": [
+    "English",
+    "Russian",
+    "Korean"
+  ],
+  "languages_level": [
+    {
+      "name": "English",
+      "level": 100
+    },
+    {
+      "name": "Russian",
+      "level": 80
+    },
+    {
+      "name": "Korean",
+      "level": 40
+    }
+  ],
+  "education": [
+    {
+      "degree": "Current University Student",
+      "field": "Software Engineering",
+      "institution": "Seowon University",
+      "location": "South Korea",
+      "status": "Currently Studying"
+    }
+  ],
+  "skills": [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "Node.js",
+    "Express.js",
+    "Python",
+    "SQL",
+    "Git",
+    "GitHub",
+    "Backend Development",
+    "Artificial Intelligence",
+    "Machine Learning",
+    "Prompt Engineering",
+    "Large Language Models"
+  ],
+  "skills_level": [
+    {
+      "name": "HTML",
+      "level": 0
+    },
+    {
+      "name": "CSS",
+      "level": 0
+    },
+    {
+      "name": "JavaScript",
+      "level": 0
+    },
+    {
+      "name": "Node.js",
+      "level": 0
+    },
+    {
+      "name": "Python",
+      "level": 0
+    }
+  ],
+  "extra_skills": [
+    "Software Development",
+    "Web Development",
+    "Backend Programming",
+    "AI Integration",
+    "Machine Learning",
+    "Problem Solving",
+    "Algorithmic Thinking",
+    "Database Management",
+    "API Development",
+    "Technical Research",
+    "Continuous Learning"
+  ],
+  "work_place": [],
+  "work_experience": [],
+  "service_desc": [
+    "Web Development and Backend Programming",
+    "Software Development",
+    "AI Integration and Automation",
+    "AI-Powered Application Development",
+    "Technical Consulting"
+  ],
+  "services": [
+    {
+      "title": "Web Development",
+      "desc": "HTML, CSS, JavaScript",
+      "icon": "web"
+    },
+    {
+      "title": "Backend Development",
+      "desc": "Node.js, Express.js",
+      "icon": "backend"
+    },
+    {
+      "title": "Software Development",
+      "desc": "JavaScript, Python",
+      "icon": "code"
+    },
+    {
+      "title": "AI Integration",
+      "desc": "Artificial Intelligence, LLMs",
+      "icon": "ai"
+    },
+    {
+      "title": "Database Development",
+      "desc": "SQL, Database Management",
+      "icon": "data"
+    },
+    {
+      "title": "Automation",
+      "desc": "AI-Powered Automation",
+      "icon": "automation"
+    }
+  ],
+  "about_me": "My name is Joseph. I am an aspiring Software and AI Engineer originally from Fergana, Uzbekistan, currently living in Seoul, South Korea, where I study at Seowon University. I am passionate about software engineering, backend development, and artificial intelligence. I am continuously developing my programming skills and exploring modern technologies to build practical, efficient, and innovative software solutions. My goal is to combine software engineering and AI to create technologies that solve real-world problems.",
+  "hero_title": "Software & AI Engineer",
+  "hero_text": "Aspiring software and AI engineer based in South Korea. Passionate about building software, exploring artificial intelligence, and turning ideas into practical solutions.",
+  "city": "Seoul",
+  "research_interests": [
+    "Artificial Intelligence",
+    "Machine Learning",
+    "Software Engineering",
+    "Backend Development",
+    "Large Language Models",
+    "AI-Powered Applications",
+    "Automation",
+    "Web Technologies",
+    "Human-Computer Interaction"
+  ],
+  "projects": [
+    {
+      "title": "Personal Portfolio Website",
+      "category": "Web Development",
+      "description": "A personal portfolio website showcasing technical skills, projects, education, and professional interests."
+    },
+    {
+      "title": "Backend Web Application",
+      "category": "Software Development",
+      "description": "A web application developed using JavaScript, Node.js, and Express.js, focusing on backend architecture and API development."
+    },
+    {
+      "title": "AI-Powered Application",
+      "category": "Artificial Intelligence",
+      "description": "Exploring the integration of artificial intelligence and large language models into practical software applications."
+    }
+  ],
+  "certifications": [],
+  "famous_words": [
+    "The best way to predict the future is to build it.",
+    "Great software starts with curiosity and grows through continuous learning.",
+    "Technology has no limits when knowledge meets creativity."
+  ],
+  "famous_name": [
+    "Alan Turing",
+    "Dennis Ritchie",
+    "Linus Torvalds"
+  ],
+  "social_media": {
+    "github": "",
+    "linkedin": "",
+    "telegram": "",
+    "website": ""
+  }
+}
