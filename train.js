@@ -1,20 +1,61 @@
-let number = 0;
-function findTheLetter(xarif,soz){
-    for(let i = 0; i < soz.length; i++){
-        if(soz[i] === xarif){
-            console.log(soz[i])
-            number++;
-        }
-    }
-    return number;
+/*
+TASK B: 
+
+Shunday function tuzing, u 1ta string parametrga ega bolsin, hamda osha stringda qatnashgan raqamlarni sonini bizga return qilsin.
+MASALAN countDigits("ad2a54y79wet0sfgb9") 7ni return qiladi.
+
+*/
+
+function countDigits(word){
+  const nums = ["0","1",'2','3','4','5','6','7','8','9'];
+  for(let n of nums){
+    for(let i = 0; i < word.length; i++){
+      if(word[i] === nums[n]){ 
+        number++;
+      }
+        // console.log(word[i] === nums[n])
+    }  
+  }
+    return number;    
 }
 
-const insertLetter = "a";
-const insertWord = "Assalom alekum Justin. Vazifa bajarildi!";
+const insertWord = "addef1gthy1j1ASDEFE11GHUJ1JUKO11";
 
-const reslt = findTheLetter(insertLetter, insertWord);
+const reslt = countDigits(insertWord); 
+console.log(reslt);
 
-console.log(`${insertWord} so'zini ichida ${insertLetter} harifi ${reslt}ta`)
+
+
+
+
+/*
+TASK A
+
+Harf sifatida kiritilgan birinchi parametr, 
+kiritilgan ikkinchi parametr tarkibida nechta ekanligini qaytaruvchi
+Funktsiya tuzing
+
+Masalan: countLetter("e", "engineer")
+'engineer' so'zi tarkibida 'e' harfi 3 marotaba takrorlanganligi uchun
+3 sonini qaytaradi
+*/
+// let number = 0;
+// function findTheLetter(xarif,soz){
+//     for(let i = 0; i < soz.length; i++){
+//         if(soz[i] === xarif){
+//             console.log(soz[i])
+//             number++;
+//         }
+//     }
+//     return number;
+// }
+
+// const insertLetter = "a";
+// const insertWord = "Assalom alekum Justin. Vazifa bajarildi!";
+
+// const reslt = findTheLetter(insertLetter, insertWord);
+
+// console.log(`${insertWord} so'zini ichida ${insertLetter} harifi ${reslt}ta`)
 
 
 

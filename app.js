@@ -2,7 +2,7 @@ console.log('Web Serverni Boshlash!!');
 const express  = require("express");
 const app =express();
 const fs = require("fs");
-const db = require('./server').db();
+
 
 let user;
 
@@ -13,8 +13,9 @@ fs.readFile("database/user.json", "utf8", (err, data) =>{
         user = JSON.parse(data)
     }
 });
-//MongoDB connect
 
+//MongoDB connect
+const db = require('./server').db();
 
 
 //1 Kirish code:
@@ -30,19 +31,37 @@ app.set("view engine", "ejs")
 //4 Routing code
 
 app.post("/create-item", (req,res) =>{
-    console.log(req.body);
+    console.log("user entered /create-item")
+    console.log(req.body.reja);
     res.json({test: "success"});
+    const new_reja = req.body.reja;
+    db.collection("plans").insertOne({reja:new_reja}, (err, data) => {
+        if(err){
+            console.log("Something went wrong!")
+        }else{
+            res.end("Successfully added!")
+        }
+    }) 
 })
+
+app.get("/", function(req, res){
+    console.log("user entered /")
+    db.collection("plans").find().toArray((err, data) =>{
+        if(err){
+            console.log(err)
+            res.end("Something went wrong!")
+        }else{
+            console.log(data);
+            res.render('reja', { items: data})
+        }
+    })
+});
+
 // profile page 
 
 app.get("/author", function( req,res){
     res.render("profile", {user : user});
 })
-
-app.get("/", function(req, res){
-    res.render('reja')
-});
-
 app.get("/about", function(req, res){
     res.end(`<h1>Siz About sahifasidasiz</h1>`)
 });

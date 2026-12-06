@@ -16,8 +16,9 @@ mongodb.connect(connectionString,
         if(err) console.log("ERROR on connection MongoDB");
         else{
             console.log("MongoDB connection success!")
-            const app = require("./app");
             module.exports = client;
+            const app = require("./app");
+            // console.log(client)
             const server = http.createServer(app);
             let PORT = 3000;
             server.listen(PORT, function(){
