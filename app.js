@@ -2,6 +2,7 @@ console.log('Web Serverni Boshlash!!');
 const express  = require("express");
 const app =express();
 const fs = require("fs");
+const db = require('./server').db();
 
 let user;
 
@@ -12,11 +13,14 @@ fs.readFile("database/user.json", "utf8", (err, data) =>{
         user = JSON.parse(data)
     }
 });
+//MongoDB connect
+
+
 
 //1 Kirish code:
 app.use(express.static("public"));
 app.use(express.json());
-app.use(express.urlencoded({extanded: true}));
+app.use(express.urlencoded({extended: true}));
 
 //2 Sessions:
 //3 Views code
