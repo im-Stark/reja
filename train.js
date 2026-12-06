@@ -1,3 +1,4 @@
+
 /*
 TASK B: 
 
@@ -6,6 +7,8 @@ MASALAN countDigits("ad2a54y79wet0sfgb9") 7ni return qiladi.
 
 */
 
+
+let number = 0;
 function countDigits(word){
   const nums = ["0","1",'2','3','4','5','6','7','8','9'];
   for(let n of nums){
@@ -19,12 +22,10 @@ function countDigits(word){
     return number;    
 }
 
-const insertWord = "addef1gthy1j1ASDEFE11GHUJ1JUKO11";
+  const insertWord = "520a7ec1ee58515f057a6fc6ce4810f6b05881a1";
 
 const reslt = countDigits(insertWord); 
 console.log(reslt);
-
-
 
 
 
