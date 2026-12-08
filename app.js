@@ -32,7 +32,7 @@ app.set("view engine", "ejs");
 app.post("/create-item", (req, res) => {
   console.log("user entered /create-item");
   // console.log(req.body.reja);
-  res.json({ test: "success" });
+  // res.json({ test: "success" });
   const new_reja = req.body.reja;
   db.collection("plans").insertOne({ reja: new_reja }, (err, data) => {
     // console.log(data.ops);
