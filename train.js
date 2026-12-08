@@ -1,3 +1,100 @@
+/*
+MITASK-C 
+
+Shunday class tuzing tuzing nomi Shop, va uni constructoriga 3 hil mahsulot pass bolsin,
+hamda classning 3ta methodi bolsin, biri qoldiq, biri sotish va biri qabul. 
+Har bir method ishga tushgan vaqt ham log qilinsin.
+
+MASALAN: const shop = new Shop(4, 5, 2); shop.qoldiq() return hozir 20:40da 4ta non, 5ta lagmon 
+va 2ta cola mavjud! shop.sotish('non', 3) & shop.qabul('cola', 4) & 
+shop.qoldiq() return hozir 20:50da 1ta non, 5ta lagmon va 6ta cola mavjud!
+
+*/ 
+
+const moment = require('moment');
+const time = moment().format("HH:mm");
+
+class Shop {
+  
+  constructor(non, lagmon, cola){
+    this.non = non;
+    this.lagmon = lagmon;
+    this.cola = cola;
+    this.products = ["non", 'lagmon', 'cola'];
+  }
+
+  //qoldiq
+  qoldiq(){
+    console.log(`Hozir ${time} da bizda ${this.non}ta non, ${this.lagmon}ta lagmon va ${this.cola}ta cola mavjud`);
+    
+  }
+
+  //sotib olish
+
+  sotish(maxsulotNomi, miqdor){
+    if(maxsulotNomi === 'non' && this.non >= miqdor){
+      this.non-= miqdor;
+      console.log("Haridingiz uchun rahmat! Mahsulot nomi va miqdori:",maxsulotNomi, miqdor)
+    }else if(maxsulotNomi === 'lagmon'  && this.lagmon >= miqdor){
+      this.lagmon-= miqdor;
+      console.log("Haridingiz uchun rahmat! Mahsulot nomi va miqdori:",maxsulotNomi, miqdor)
+    }else if(maxsulotNomi === 'cola'  && this.cola >= miqdor){
+      this.cola-= miqdor;
+      console.log("Haridingiz uchun rahmat! Mahsulot nomi va miqdori:",maxsulotNomi, miqdor,)
+    }else{
+      console.log("Afsuski bizda bunday mahsulot mavjud emas!")
+      return;
+    }
+
+  }
+
+    qabul(maxsulotNomi, miqdor){
+    if(maxsulotNomi === 'non'){
+      this.non+= miqdor;
+      console.log(`Omborga ${miqdor}ta ${maxsulotNomi} qoshildi!`)
+    }else if(maxsulotNomi === 'lagmon'){
+      this.lagmon+= miqdor;
+      console.log(`Omborga ${miqdor}ta ${maxsulotNomi} qoshildi!`)
+    }else if(maxsulotNomi === 'cola'){
+      this.cola+= miqdor;
+      console.log(`Omborga ${miqdor}ta ${maxsulotNomi} qoshildi!`)
+    }else{
+      console.log("Afsuski bizda bunday mahsulot mavjud emas!")
+      return;
+    }
+
+  }
+
+}
+
+const shop = new Shop(5,5,5);
+
+shop.qoldiq();
+shop.sotish('cola', 2);
+// shop.sotibOlish('lagmon', 2);
+// shop.sotibOlish('cola', 2);
+shop.qoldiq();
+shop.sotish('cola', 4)
+shop.qabul('non', 5)
+shop.sotish('non', 7)
+shop.qabul('lagmon', 10)
+shop.qoldiq();
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 /*
 TASK B: 
@@ -8,24 +105,24 @@ MASALAN countDigits("ad2a54y79wet0sfgb9") 7ni return qiladi.
 */
 
 
-let number = 0;
-function countDigits(word){
-  const nums = ["0","1",'2','3','4','5','6','7','8','9'];
-  for(let n of nums){
-    for(let i = 0; i < word.length; i++){
-      if(word[i] === nums[n]){ 
-        number++;
-      }
-        // console.log(word[i] === nums[n])
-    }  
-  }
-    return number;    
-}
+// let number = 0;
+// function countDigits(word){
+//   const nums = ["0","1",'2','3','4','5','6','7','8','9'];
+//   for(let n of nums){
+//     for(let i = 0; i < word.length; i++){
+//       if(word[i] === nums[n]){ 
+//         number++;
+//       }
+//         // console.log(word[i] === nums[n])
+//     }  
+//   }
+//     return number;    
+// }
 
-  const insertWord = "520a7ec1ee58515f057a6fc6ce4810f6b05881a1";
+//   const insertWord = "520a7ec1ee58515f057a6fc6ce4810f6b05881a1";
 
-const reslt = countDigits(insertWord); 
-console.log(reslt);
+// const reslt = countDigits(insertWord); 
+// console.log(reslt);
 
 
 
