@@ -1,4 +1,22 @@
 /*
+TASK D : 
+
+Shunday function tuzing, u 2ta string parametr ega bolsin, hamda agar har ikkala string bir hil harflardan iborat bolsa true aks holda false qaytarsin
+
+MASALAN checkContent("mitgroup", "gmtiprou") return qiladi true;
+*/
+
+function checkContent(a, b) {
+  a = a.replaceAll(" ", "").toLowerCase();
+  b = b.replaceAll(" ", "").toLowerCase();
+
+  return a.split("").sort().join("") === b.split("").sort().join("");
+}
+
+const result = checkContent("mitgroup  ", "gmtiprou");
+console.log(result);
+
+/*
 MITASK-C 
 
 Shunday class tuzing tuzing nomi Shop, va uni constructoriga 3 hil mahsulot pass bolsin,
@@ -11,89 +29,89 @@ shop.qoldiq() return hozir 20:50da 1ta non, 5ta lagmon va 6ta cola mavjud!
 
 */
 
-const moment = require("moment");
-const time = moment().format("HH:mm");
+// const moment = require("moment");
+// const time = moment().format("HH:mm");
 
-class Shop {
-  constructor(non, lagmon, cola) {
-    this.non = non;
-    this.lagmon = lagmon;
-    this.cola = cola;
-    this.products = ["non", "lagmon", "cola"];
-  }
+// class Shop {
+//   constructor(non, lagmon, cola) {
+//     this.non = non;
+//     this.lagmon = lagmon;
+//     this.cola = cola;
+//     this.products = ["non", "lagmon", "cola"];
+//   }
 
-  //qoldiq
-  qoldiq() {
-    console.log(
-      `Hozir ${time} da bizda ${this.non}ta non, ${this.lagmon}ta lagmon va ${this.cola}ta cola mavjud`,
-    );
-  }
+//   //qoldiq
+//   qoldiq() {
+//     console.log(
+//       `Hozir ${time} da bizda ${this.non}ta non, ${this.lagmon}ta lagmon va ${this.cola}ta cola mavjud`,
+//     );
+//   }
 
-  //sotib olish
+//   //sotib olish
 
-  sotish(maxsulotNomi, miqdor) {
-    if (maxsulotNomi === "non" && this.non >= miqdor) {
-      this.non -= miqdor;
-      console.log(
-        `Hozir vaqt ${time}, Haridingiz uchun rahmat! Mahsulot nomi va miqdori:`,
-        maxsulotNomi,
-        miqdor,
-      );
-    } else if (maxsulotNomi === "lagmon" && this.lagmon >= miqdor) {
-      this.lagmon -= miqdor;
-      console.log(
-        `Hozir vaqt ${time}, Haridingiz uchun rahmat! Mahsulot nomi va miqdori:`,
-        maxsulotNomi,
-        miqdor,
-      );
-    } else if (maxsulotNomi === "cola" && this.cola >= miqdor) {
-      this.cola -= miqdor;
-      console.log(
-        `Hozir vaqt ${time}, Haridingiz uchun rahmat! Mahsulot nomi va miqdori:`,
-        maxsulotNomi,
-        miqdor,
-      );
-    } else {
-      console.log("Afsuski bizda bunday mahsulot mavjud emas!");
-      return;
-    }
-  }
+//   sotish(maxsulotNomi, miqdor) {
+//     if (maxsulotNomi === "non" && this.non >= miqdor) {
+//       this.non -= miqdor;
+//       console.log(
+//         `Hozir vaqt ${time}, Haridingiz uchun rahmat! Mahsulot nomi va miqdori:`,
+//         maxsulotNomi,
+//         miqdor,
+//       );
+//     } else if (maxsulotNomi === "lagmon" && this.lagmon >= miqdor) {
+//       this.lagmon -= miqdor;
+//       console.log(
+//         `Hozir vaqt ${time}, Haridingiz uchun rahmat! Mahsulot nomi va miqdori:`,
+//         maxsulotNomi,
+//         miqdor,
+//       );
+//     } else if (maxsulotNomi === "cola" && this.cola >= miqdor) {
+//       this.cola -= miqdor;
+//       console.log(
+//         `Hozir vaqt ${time}, Haridingiz uchun rahmat! Mahsulot nomi va miqdori:`,
+//         maxsulotNomi,
+//         miqdor,
+//       );
+//     } else {
+//       console.log("Afsuski bizda bunday mahsulot mavjud emas!");
+//       return;
+//     }
+//   }
 
-  qabul(maxsulotNomi, miqdor) {
-    if (maxsulotNomi === "non") {
-      this.non += miqdor;
-      console.log(
-        `Hozir vaqt ${time}, Omborga ${miqdor}ta ${maxsulotNomi} qoshildi!`,
-      );
-    } else if (maxsulotNomi === "lagmon") {
-      this.lagmon += miqdor;
-      console.log(
-        `Hozir vaqt ${time}, Omborga ${miqdor}ta ${maxsulotNomi} qoshildi!`,
-      );
-    } else if (maxsulotNomi === "cola") {
-      this.cola += miqdor;
-      console.log(
-        `Hozir vaqt ${time}, Omborga ${miqdor}ta ${maxsulotNomi} qoshildi!`,
-      );
-    } else {
-      console.log("Afsuski bizda bunday mahsulot mavjud emas!");
-      return;
-    }
-  }
-}
+//   qabul(maxsulotNomi, miqdor) {
+//     if (maxsulotNomi === "non") {
+//       this.non += miqdor;
+//       console.log(
+//         `Hozir vaqt ${time}, Omborga ${miqdor}ta ${maxsulotNomi} qoshildi!`,
+//       );
+//     } else if (maxsulotNomi === "lagmon") {
+//       this.lagmon += miqdor;
+//       console.log(
+//         `Hozir vaqt ${time}, Omborga ${miqdor}ta ${maxsulotNomi} qoshildi!`,
+//       );
+//     } else if (maxsulotNomi === "cola") {
+//       this.cola += miqdor;
+//       console.log(
+//         `Hozir vaqt ${time}, Omborga ${miqdor}ta ${maxsulotNomi} qoshildi!`,
+//       );
+//     } else {
+//       console.log("Afsuski bizda bunday mahsulot mavjud emas!");
+//       return;
+//     }
+//   }
+// }
 
-const shop = new Shop(5, 5, 5);
+// const shop = new Shop(5, 5, 5);
 
-shop.qoldiq();
-shop.sotish("cola", 2);
-// shop.sotibOlish('lagmon', 2);
-// shop.sotibOlish('cola', 2);
-shop.qoldiq();
-shop.sotish("cola", 4);
-shop.qabul("non", 5);
-shop.sotish("non", 7);
-shop.qabul("lagmon", 10);
-shop.qoldiq();
+// shop.qoldiq();
+// shop.sotish("cola", 2);
+// // shop.sotibOlish('lagmon', 2);
+// // shop.sotibOlish('cola', 2);
+// shop.qoldiq();
+// shop.sotish("cola", 4);
+// shop.qabul("non", 5);
+// shop.sotish("non", 7);
+// shop.qabul("lagmon", 10);
+// shop.qoldiq();
 
 /*
 TASK B: 
